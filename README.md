@@ -21,3 +21,5 @@ An end-to-end AI tool that scrapes job postings, extracts structured details, an
 - Python (LangChain, LLaMA 3.3 with Groq, BeautifulSoup/WebBaseLoader)
 - LangChain StructuredOutputParser for JSON validation
 - LLM Prompt Engineering for extraction + generation
+
+**Note: create your .env file with API Key**
